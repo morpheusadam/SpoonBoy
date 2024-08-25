@@ -1,74 +1,79 @@
-# Singbox Plus çekirdeği ve X-ray Napker ile İran için en uygun ayarlara sahip V2RayN masaüstü yazılımı
+<p align="center">
+  <img src="./Images/nospoon.jpg" alt="nospoon">
+</p>
 
+<p align="center">
+  <img src="./Images/Screenshot%202024-08-25%20204304.png" alt="Screenshot">
+</p>
 
-|Document language ：|Link|
-----|----
-|ایران|<a href="./README.md">مستندات فارسی</a>|
-|English|<a href="./README_EN.md">English Document</a>|
-|中文|<a href="./README_ZH.md">中文文档</a>|
-|Türkiye|<a href="./README_TUR.md">Türkçe Dokümantasyon</a>|
+بەرنامەی V2RAY بە گەورەترین پاکێجی بەشداریکردنەکان پێشکەش دەکرێت. ئەم پاکێجە پێک دێت لە:
 
+- **پشکنین بە پێی وڵاتەکان**: ئەم تایبەتمەندییە ڕێگە دەدات بە بەکارهێنەران بۆ دەستپێکردن بە سێرڤەرە جیاوازەکان لە وڵاتە جیاوازەکان. ئەمە یارمەتی دەدات بۆ باشترکردنی خێرایی و پاراستنی پەیوەندیدان، و ئەزموونی بەکارهێنەر باشتر دەکات.
+- **بە پێی پرۆتۆکۆلەکان**: پشتیوانی لە پرۆتۆکۆلە جیاوازەکان وەک VMess، VLESS، Shadowsocks و Trojan بە بەکارهێنەران فەرمیتر دەکات. هەر یەک لە ئەم پرۆتۆکۆلەکانە تایبەتمەندی و بەکارهێنانی تایبەتی خۆیان هەیە کە دەتوانرێت بە پێی پێویستی بەکارهێنەر هەڵبژێردرێت.
+- **بە پێی تۆڕە کۆمەڵایەتیەکان**: ڕێکخستنە باشکراوەکان بۆ دەستپێکردن بە تۆڕە کۆمەڵایەتیە بەناوبانگەکان بە خێرایی و پاراستنی بەرز. ئەم تایبەتمەندییە ڕێگە دەدات بە بەکارهێنەران بۆ دەستپێکردن بە تۆڕە کۆمەڵایەتیەکان بێ ئەوەی کە نیگەرانی لە سنووردارکردن و فلتەرکردن هەبێت.
+- **پێکدێت لە گەورەترین پۆرتە کراوەکان**: بەکارهێنانی پۆرتە کراوەکان بۆ لەناوچوونەوەی سنووردارکردن و فلتەرکردن لە وڵاتەکان وەک ئێران و چین. ئەم تایبەتمەندییە ڕێگە دەدات بە بەکارهێنەران بۆ ئاسانەوە لەناوچوونەوەی سنووردارکردنی ئینتەرنێت و دەستپێکردن بە ناوەڕۆکی خوازیراوی خۆیان.
 
-![V2RaN](./images/V2RaN.jpg)
+ئەم بەرنامەیە بۆ پێشکەشکردنی باشترین ئەزموونی بەکارهێنەر و پاراستنی بەرز دیزاین کراوە. پێکدێت لە ڕێکخستنە بنەڕەتیە باشکراوەکان بۆ بەکارهێنەران کە ئاسانە بۆ بەکارهێنان. هەروەها، ئەم بەرنامەیە دیزاین کراوە بۆ خێراتر گۆڕانکاری لە ژینگەی ئینتەرنێت و پێویستی بەکارهێنەران.
 
-### Config'de yapılan değişiklikler:
+تایبەتمەندیە سەرەکیەکانی بەرنامە پێکدێت لە:
 
-1- Varsayılan dili İngilizce olarak değiştirme
+1. **وەشانی بەکارهێنەر سادە و بەکارهێنەرپەسەند**: دیزاین کراوە بۆ ئاسانکردنی بەکارهێنان هەتا بۆ بەکارهێنەری نوێ.
+2. **پشتیوانی لە چەندین پلاتفۆرم**: دەتوانرێت لە سیستەمە کارەکان جیاوازەکان وەک Windows، Linux، macOS، iOS و Android بەکارببرێت.
+3. **نوێکردنەوەیەکانی هەموو جار**: پێشکەشکردنی نوێکردنەوەیەکانی هەموو جار بۆ باشترکردنی کارکرد و پاراستنی بەرنامە.
+4. **پشتیوانی فنی**: پێشکەشکردنی پشتیوانی فنی بۆ بەکارهێنەران بۆ چارەسەرکردنی کێشەکان و وەڵامدانەوەی پرسیارەکان.
 
-2- Varsayılan parmak izini ve kullanıcı aracısını Firefox'a ayarlama
+ئەم بەرنامەیە، بە بەکارهێنانی تێکنەلۆژیاکانی پێشکەوتوو و پرۆتۆکۆلە پاراستنەکان، ئەزموونیەکی بێنظیر لە ئینتەرنێتی ئازاد و بێ سنوور بۆ بەکارهێنەران پێشکەش دەکات.
 
-3- Parçayı varsayılan olarak etkinleştirin
+## ڕێنمایی بەکارهێنان
 
-4- İran siteleri için yönlendirme ayarları
+### 1. کلونکردنی بەرنامە
+یەکەم، بەرنامەکە لە مخزنە گیت‌هابەوە کلون بکە:
 
-5- Sistemle uyumlu temanın aktif hale getirilmesi ve indirme ve yükleme hızının görüntülenmesi
-
-6- Alt bağlantılar ve beş Warp sunucusu ekleme
-
-7- Başlangıçta minimum yazılım aktivasyonu
-
-
-### Nasıl kullanılır?
- - İlk olarak, aşağıdaki bağlantıdan V2RayN'nin 32 veya 64 bit sürümlerinden birini indirin ve çıkarın:
-
-```
-https://github.com/2dust/v2rayN/releases
+```bash
+git clone https://github.com/morpheusadam/SpooBboy
 ```
 
- - Ardından guiNConfig.json ve guiNDB.db dosyasını indirerek v2rayN > guiConfigs yoluna kopyalayın ve yazılımı çalıştırın.
+### 2. چوونە ناو بەرنامە
+دوای کلونکردن، بچۆ ناو بەرنامەکە. نوێترین نوێکردنەوەیەکانی سابەکان و VPNەکان ئامادەن بۆ بەکاربردن.
 
+### 3. نوێکردنەوەی سابەکان
+بۆ بەکارهێنانی باشتر لە بەرنامەکە، دەتوانی لە فایلی خوارەوە بەکارببەی:
+- [README/SUB-LIST.md](README/SUB-LIST.md)
 
+سابەکان کۆپی بکە و لە بەرنامەکە، بچۆ بۆ `SUBSCRIPTION GROUP -> UPDATE SUBSCRIPTION` لە منیوی سەرەوە و سابە نوێکان نوێ بکە.
 
-###V2RayN yazılımının çalışması için X-ray çekirdeğini ve Singbox'ı indirmesi gerekir, bu da ilgili dosyayı aşağıdaki bağlantılardan indirip v2rayN > bin yoluna kopyalamanız önerilir:
+### 4. سابەکان بۆ یاری و Spotify
+بۆ دەستپێکردن بە سابە تایبەتی بۆ یاری و Spotify بە وڵاتی خوازیراوی، لە فایلی خوارەوە بەکارببە:
+- [README/CUNITRIES.md](README/CUNITRIES.md)
 
+### 5. لیستی چەناڵەکانی تێلەگرام بۆ دروستکردنی v2raycollector
+لیستی چەناڵەکانی تێلەگرام بۆ دروستکردنی v2raycollector لە فایلی خوارەوە بەردەستە:
+- [README/TELEGRAM-CHANELS.md](README/TELEGRAM-CHANELS.md)
 
-- Aşağıdaki bağlantıdan sing-box-plus çekirdeğini indirin ve sing_box klasörünün altındaki bin klasörüne koyun.
+### 6. لیستی نۆدەکان بۆ دروستکردنی v2raycollector
+لیستی نۆدەکان بۆ دروستکردنی v2raycollector هەروەها لە فایلی خوارەوە بەردەستە:
+- [README/NODES.md](README/NODES.md)
 
+### 7. لیستی بەرنامەکان بۆ دروستکردن و بەکارهێنانی ڕێکخستنی v2ray
+لیستی بەرنامە پێویستەکان بۆ دروستکردن و بەکارهێنانی ڕێکخستنی v2ray لە فایلی خوارەوە بەردەستە:
+- [README/CLIENTS.md](README/CLIENTS.md)
 
-```
-https://github.com/kyochikuto/sing-box-plus/releases
-```
+### لینکەکان بۆ فایلەکانی README
 
-- X-ışını çekirdeği için yukarıdaki adımları uygulayacağız.
+| وەسف | لینک |
+|------|------|
+| لیستی هەموو بەرنامەکان بۆ بەکارهێنانی ڕێکخستنی v2ray (Windows, Linux, macOS, iOS, Android) | [README/CLIENTS.md](README/CLIENTS.md) |
+| بەهێزترین لیستی سابسکریپشن v2ray | [README/SUB-LIST.md](README/SUB-LIST.md) |
+| پشکنین بە پێی وڵات بۆ بەکارهێنانی سنووردار | [README/CUNITRIES.md](README/CUNITRIES.md) |
+| نۆدەکانی v2ray بۆ دروستکردنی ڕێکخستن | [README/NODES.md](README/NODES.md) |
+| چەناڵەکانی تێلەگرام پەخشکەرە v2ray بۆ دروستکردنی v2raycollector | [README/TELEGRAM-CHANELS.md](README/TELEGRAM-CHANELS.md) |
 
+### هەلبژاردنی زمان
+- [ئینگلیزی](README/README_EN.md)
+- [کوردی](README/README_KUR.md)
+- [چینی](README/README_ZH.md)
+- [فارسی](README/README_FA.md)
 
-```
-https://github.com/GFW-knocker/Xray-core/releases
-```
-
-
-### Kolaylaştırmak için adımları uyguladım ve hazır dosyayı yayın bölümüne indirmek için koydum, indirip kullanabilirsiniz.
-
-
-Önceki sürümü güncellemek için update.zip dosyasını indirin ve önceki klasörde değiştirin.
-
-**Uyarı: Bir alt bağlantınız veya kişisel bir yapılandırmanız varsa, yedeklediğinizden emin olun!!**
-
-
-
-# Özgürlük 🕊️ umuduyla
-
-### به یاد دوستای عزیزمون سگارو و یوسف 
-### Sevgili dostlarımız Segaro ve Yusuf'un anısına
-
-
+### پەیوەندیەکان
+- [LinkedIn](https://www.linkedin.com/in/morpheusadam)
+- [Telegram](https://t.me/morpheusadam)
