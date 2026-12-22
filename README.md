@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [v2ray-config/tools/SpoonBoy](https://github.com/morpheusadam/v2ray-config/tree/main/tools/SpoonBoy). This repo is archived (read-only); releases stay available here.
+
 # SpoonBoy
 
 SpoonBoy is a bundle of V2Ray and Xray subscription lists, node lists, and ready-to-use client configurations, for users in restricted networks who want a working setup without assembling one themselves.
