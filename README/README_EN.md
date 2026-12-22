@@ -74,5 +74,4 @@ The list of applications needed for creating and using v2ray configuration is av
 - [Persian](README/README_FA.md)
 
 ### Contacts
-- [LinkedIn](https://www.linkedin.com/in/morpheusadam)
 - [Telegram](https://t.me/morpheusadam)

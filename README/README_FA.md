@@ -93,5 +93,4 @@ git clone https://github.com/morpheusadam/SpooBboy
 - [فارسی](README/README_FA.md)
 
 ### ارتباطات
-- [LinkedIn](https://www.linkedin.com/in/morpheusadam)
 - [Telegram](https://t.me/morpheusadam)
